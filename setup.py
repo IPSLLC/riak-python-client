@@ -21,7 +21,7 @@ else:
     install_requires.append('python3_protobuf >=2.4.1, <2.6.0')
     requires.append('python3_protobuf(>=2.4.1, <2.6.0)')
 
-if sys.version_info[:3] >= (3.13.0):
+if sys.version_info[:3] >= (3, 13, 0):
     install_requires.append('legacy-cgi >= 2.6.4')
     requires.append('legacy-cgi >= 2.6.4')
 
