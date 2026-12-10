@@ -22,8 +22,8 @@ else:
     requires.append('python3_protobuf(>=2.4.1, <2.6.0)')
 
 if sys.version_info[:3] >= (3, 13, 0):
-    install_requires.append('legacy-cgi >= 2.6')
-    requires.append('legacy-cgi(>=2.6)')
+    install_requires.append('legacy_cgi >= 2.6')
+    requires.append('legacy_cgi(>=2.6)')
 
 with codecs.open('README.md', 'r', 'utf-8') as f:
     readme_md = f.read()
