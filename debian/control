@@ -17,7 +17,7 @@ Homepage: <insert the upstream URL, if relevant>
 
 Package: python-riak
 Architecture: all
-Depends: ${python:Depends}, ${shlibs:Depends}, ${misc:Depends}
+Depends: ${python3:Depends}, ${misc:Depends}
 Description: python_riak fork (IPS)
  <insert long description, indented with spaces>
 
