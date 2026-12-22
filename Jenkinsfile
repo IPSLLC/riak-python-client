@@ -36,7 +36,7 @@ pipeline {
 
                 stage('Source package') {
                     steps {
-                        buildDebianSourcePackage()
+                        buildDebianSourcePackage('includeVcs': true)
                     }
                 }
 
