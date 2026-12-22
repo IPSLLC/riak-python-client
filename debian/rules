@@ -1,9 +1,9 @@
 #!/usr/bin/make -f
 
 export DH_VERBOSE=1
-export SETUPTOOLS_USE_DISTUTILS=stdlib
+export PYBUILD_SYSTEM=pyproject
 
 %:
-	dh $@ -Spybuild
+	dh $@ --with python3 --buildsystem=pybuild
 
 
